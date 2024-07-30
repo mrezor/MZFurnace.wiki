@@ -8,7 +8,7 @@ commands:
       use: true
       time: 60
 ```
-| Parameter | Description |
-| --- | --- |
-| use | List all new or modified files |
-| time | Show file differences that haven't been staged |
+| Parameter | Type | Description |
+| --- | --- | --- |
+| use | ... | List all new or modified files |
+| time | ... | Show file differences that haven't been staged |
