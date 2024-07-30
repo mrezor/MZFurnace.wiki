@@ -2,5 +2,11 @@
 Add a **Cooldown** to any command
 
 ```JAVA
-Soon
+commands:
+  furnace:
+    permission:
+      use: true
+    cooldown:
+      use: true
+      time: 60
 ```
