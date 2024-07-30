@@ -11,4 +11,4 @@ commands:
 | Parameter | Type | Possibilities | Default | Description |
 | --- | --- | --- | --- | --- |
 | use | boolean | true / false | true | You can **enable**/**disable** Cooldown |
-| time | integer | none | 60 |  |
+| time | integer |  | 60 |  |
