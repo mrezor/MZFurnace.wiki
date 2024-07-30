@@ -10,5 +10,5 @@ commands:
 ```
 | Parameter | Type | Possibilities | Default | Description |
 | --- | --- | --- | --- | --- |
-| use | boolean | true / false | true | List all new or modified files |
-| time | integer | none | 60 | Show file differences that haven't been staged |
+| use | boolean | true / false | true | You can **enable**/**disable** Cooldown |
+| time | integer | none | 60 |  |
