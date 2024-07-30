@@ -1,1 +1,1 @@
-Welcome to the MZFurnace wiki!
+# Welcome to the MZFurnace wiki!
