@@ -1,2 +1,2 @@
 # Configuration : 
-* ## [test](https://google.com/)
+* ## [test](https://github.com/mrezor/MZFurnace/wiki/Configuration)
