@@ -1,4 +1,6 @@
 # Cooldown
 Add a **Cooldown** to any command
 
-```local name = "Soon"```
+```JS
+local name = "Soon"
+```
