@@ -10,5 +10,5 @@ commands:
 ```
 | Parameter | Type | Description |
 | --- | --- | --- |
-| use | ... | List all new or modified files |
-| time | ... | Show file differences that haven't been staged |
+| use | boolean | List all new or modified files |
+| time | integer | Show file differences that haven't been staged |
