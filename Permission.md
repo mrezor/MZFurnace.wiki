@@ -1,4 +1,4 @@
-# Listes des permissions :
+# Lists of all permissions :
 | Command | permission|
 | --- | --- |
 | /furnace | furnace.use |
