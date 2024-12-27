@@ -1,4 +1,4 @@
-# Cooldown
+# Cooldown :
 Add a **Cooldown** to any command
 
 ```JAVA
@@ -14,7 +14,7 @@ commands:
 | time | integer |  | 60 | Cooldown time in **seconds** |
 
 
-# Permission
+# Permission :
 Use permissions or not
 
 ```JAVA
