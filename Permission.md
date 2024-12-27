@@ -1,5 +1,6 @@
 # Listes des permissions :
 | Command | permission|
 | --- | --- |
-| use | boolean |
-| time | integer |
+| /furnace | furnace.use |
+| /furnace reload | furnace.reload.use |
+| /furnace gui | furnace.gui.use |
