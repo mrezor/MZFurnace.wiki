@@ -1,6 +1,6 @@
 # Lists of all permissions :
 | Command | aliases | permission | bypass permission |
 | --- | --- | --- | --- |
-| /furnace | ~ | furnace.use | ~ |
-| /furnace reload | ~ | furnace.reload.use | ~ |
-| /furnace gui | ~ | furnace.gui.use | ~ |
+| /furnace | X | furnace.use | X |
+| /furnace reload | X | furnace.reload.use | X |
+| /furnace gui | X | furnace.gui.use | X |
