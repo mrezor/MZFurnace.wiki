@@ -1,1 +1,1 @@
-# [Configuration :](https://github.com/mrezor/MZFurnace/wiki/Configuration)
+.
